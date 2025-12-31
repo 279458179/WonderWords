@@ -1,0 +1,7 @@
+{
+  "name": "WonderWords Kids",
+  "description": "A cute and interactive English learning playground for children featuring AI-powered flashcards, storytelling, and a chat buddy.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
